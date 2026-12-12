@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(circle at 75% 22%, rgba(16, 185, 129, 0.16), transparent 40%),
+    radial-gradient(circle at 18% 12%, rgba(5, 150, 105, 0.12), transparent 36%),
+    radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.08), transparent 45%),
+    #040806;
+  color: #e2e8f0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+}
+
+.glass-3d-card {
+  background: linear-gradient(155deg, rgba(10, 22, 16, 0.86), rgba(5, 11, 8, 0.82));
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(16, 185, 129, 0.22);
+  box-shadow:
+    0 18px 40px -15px rgba(0, 0, 0, 0.9),
+    0 0 24px -12px rgba(16, 185, 129, 0.16),
+    inset 0 1px 0 0 rgba(52, 211, 153, 0.10);
+  transform-style: preserve-3d;
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.glass-3d-card:hover {
+  transform: perspective(1000px) rotateX(1deg) rotateY(-1deg) translateY(-2px);
+  border-color: rgba(52, 211, 153, 0.45);
+  box-shadow:
+    0 24px 48px -12px rgba(0, 0, 0, 0.95),
+    0 0 28px -8px rgba(16, 185, 129, 0.28),
+    inset 0 1px 0 0 rgba(110, 231, 183, 0.18);
+}
+
+.emerald-glow-btn {
+  background: linear-gradient(135deg, #22c55e, #10b981);
+  box-shadow: 0 0 26px rgba(16, 185, 129, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.emerald-glow-btn:hover {
+  background: linear-gradient(135deg, #34d399, #10b981);
+  box-shadow: 0 0 34px rgba(52, 211, 153, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+/* Custom sleek dark-emerald scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(6, 17, 11, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.6);
+}
